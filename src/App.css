@@ -1,0 +1,297 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #07130f;
+  color: white;
+}
+
+.container {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #10231a;
+  border-bottom: 1px solid #405346;
+}
+
+.navbar h2 {
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+.navbar span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #d9bf88;
+}
+
+.hero {
+  height: 680px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #14271e;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: zoom 4s ease;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(1.08);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 15, 10, 0.9),
+    rgba(2, 15, 10, 0.6),
+    rgba(2, 15, 10, 0.1)
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  margin-left: 10%;
+  max-width: 650px;
+}
+
+.tag {
+  color: #e1c58b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.location {
+  color: #e0d3b5;
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.content h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(48px, 7vw, 90px);
+  line-height: 1.1;
+  margin-bottom: 22px;
+}
+
+.description {
+  max-width: 480px;
+  color: #e4e9e5;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.details {
+  display: flex;
+  gap: 60px;
+  margin: 35px 0;
+}
+
+.details div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.details span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #d9bf88;
+}
+
+.details strong {
+  font-size: 14px;
+}
+
+.explore-btn {
+  display: inline-block;
+  background: #d9bf88;
+  color: #14271e;
+  padding: 16px 28px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.controls {
+  position: absolute;
+  right: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.controls button {
+  width: 48px;
+  height: 48px;
+  border: 1px solid white;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #d9bf88;
+  color: #14271e;
+}
+
+.dots {
+  position: absolute;
+  bottom: 35px;
+  left: 10%;
+  z-index: 5;
+  display: flex;
+  gap: 12px;
+}
+
+.dot {
+  width: 25px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  width: 48px;
+  background: #d9bf88;
+}
+
+.about {
+  text-align: center;
+  padding: 75px 10%;
+  background: #10231a;
+}
+
+.about h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.about p:first-child {
+  color: #d9bf88;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.about p:last-child {
+  color: #b9c8bd;
+  font-size: 14px;
+  line-height: 2;
+}
+
+footer {
+  background: #07130f;
+  padding: 25px;
+  text-align: center;
+  color: #b9c8bd;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar h2 {
+    font-size: 15px;
+  }
+
+  .navbar span {
+    display: none;
+  }
+
+  .hero {
+    height: 650px;
+  }
+
+  .content {
+    margin: 0 7%;
+    padding-right: 35px;
+  }
+
+  .content h1 {
+    font-size: 48px;
+  }
+
+  .description {
+    font-size: 12px;
+  }
+
+  .details {
+    gap: 25px;
+  }
+
+  .controls {
+    right: 3%;
+    top: auto;
+    bottom: 85px;
+    transform: none;
+    flex-direction: row;
+  }
+
+  .controls button {
+    width: 38px;
+    height: 38px;
+  }
+
+  .dots {
+    left: 7%;
+    bottom: 40px;
+  }
+
+  .about h2 {
+    font-size: 28px;
+  }
+}
